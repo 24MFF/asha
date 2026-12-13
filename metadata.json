@@ -1,0 +1,6 @@
+{
+  "name": "Asha Foods",
+  "description": "Aplikasi Penjualan Otak-Otak Goreng Frozen modern, lengkap dengan halaman admin, manajemen produk, sistem keranjang, checkout QRIS, dan pelaporan penjualan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
